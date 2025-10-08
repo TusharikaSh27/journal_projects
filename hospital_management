@@ -1,0 +1,13 @@
+creating a hospital amanagement 
+using jdbc mysql
+
+problems faced
+integrating mysql with the frontend
+had to install the whole package of mysql with the server 
+
+after installing the package the folw got better
+
+
+backened
+- jdbc
+  - syntax imp to work 
